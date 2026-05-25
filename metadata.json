@@ -1,0 +1,6 @@
+{
+  "name": "Apex Drive",
+  "description": "High-converting luxury car rental platform with cinematic visuals",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
